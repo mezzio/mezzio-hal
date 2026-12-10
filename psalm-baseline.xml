@@ -147,6 +147,12 @@
       <code><![CDATA[$data['urlGeneratorServiceName'] ?? LinkGenerator\UrlGeneratorInterface::class]]></code>
     </MixedArgument>
   </file>
+  <file src="src/Metadata/AbstractCollectionMetadata.php">
+    <MissingClassConstType>
+      <code><![CDATA[TYPE_PLACEHOLDER = 'placeholder']]></code>
+      <code><![CDATA[TYPE_QUERY       = 'query']]></code>
+    </MissingClassConstType>
+  </file>
   <file src="src/Metadata/AbstractMetadata.php">
     <MissingConstructor>
       <code><![CDATA[$class]]></code>
