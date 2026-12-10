@@ -14,8 +14,8 @@ use PHPUnit\Framework\TestCase;
  */
 final class MetadataMapTest extends TestCase
 {
-    /** @psalm-var non-empty-list<class-string<Metadata\AbstractMetadata>> */
-    private $metadataClasses = [
+    /** @var non-empty-list<class-string<Metadata\AbstractMetadata>> */
+    private const METADATA_CLASSES = [
         Metadata\AbstractMetadata::class,
         Metadata\AbstractCollectionMetadata::class,
         Metadata\AbstractResourceMetadata::class,
@@ -35,27 +35,27 @@ final class MetadataMapTest extends TestCase
 
     /**
      * @psalm-return Generator<class-string<Metadata\AbstractMetadata>, array{
-     *  0: class-string<Metadata\AbstractMetadata>,
-     *  1: Metadata\AbstractMetadata&MockObject
+     *  0: class-string<Metadata\AbstractMetadata>
      * }>
      */
-    public function validMetadataTypes(): Generator
+    public static function validMetadataTypes(): Generator
     {
-        foreach ($this->metadataClasses as $class) {
-            $metadata = $this->createMock($class);
-            $metadata
-                ->method('getClass')
-                ->willReturn($class);
-
-            yield $class => [$class, $metadata];
+        foreach (self::METADATA_CLASSES as $class) {
+            yield $class => [$class];
         }
     }
 
     /**
+     * @param class-string<Metadata\AbstractMetadata> $class
      * @dataProvider validMetadataTypes
      */
-    public function testCanAggregateAnyMetadataType(string $class, Metadata\AbstractMetadata $metadata): void
+    public function testCanAggregateAnyMetadataType(string $class): void
     {
+        $metadata = $this->createMock($class);
+        $metadata
+            ->method('getClass')
+            ->willReturn($class);
+
         self::assertFalse($this->map->has($class));
         $this->map->add($metadata);
         self::assertTrue($this->map->has($class));

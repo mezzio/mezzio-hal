@@ -94,7 +94,7 @@ final class HalResponseFactoryTest extends TestCase
     /**
      * @psalm-return array<string, array{0: string}>
      */
-    public function jsonAcceptHeaders(): array
+    public static function jsonAcceptHeaders(): array
     {
         return [
             'application/json'             => ['application/json'],
@@ -150,7 +150,7 @@ final class HalResponseFactoryTest extends TestCase
     /**
      * @psalm-return array<string, array{0: string}>
      */
-    public function xmlAcceptHeaders(): array
+    public static function xmlAcceptHeaders(): array
     {
         return [
             'application/xml'             => ['application/xml'],
@@ -207,7 +207,7 @@ final class HalResponseFactoryTest extends TestCase
     /**
      * @psalm-return array<string, array{0: string, 1: string, 2: string, 3: string}>
      */
-    public function customMediaTypes(): array
+    public static function customMediaTypes(): array
     {
         // @codingStandardsIgnoreStart
         return [

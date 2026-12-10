@@ -22,7 +22,7 @@ final class ExceptionTest extends TestCase
     }
 
     /** @return iterable<string, array{0: string}> */
-    public function exception(): iterable
+    public static function exception(): iterable
     {
         $namespace = substr(ExceptionInterface::class, 0, strrpos(ExceptionInterface::class, '\\') + 1);
 

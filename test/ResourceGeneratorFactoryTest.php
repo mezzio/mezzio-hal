@@ -61,7 +61,7 @@ final class ResourceGeneratorFactoryTest extends TestCase
      *     }
      * >
      */
-    public function missingOrEmptyStrategiesConfiguration(): iterable
+    public static function missingOrEmptyStrategiesConfiguration(): iterable
     {
         yield 'missing-top-level' => [[]];
         yield 'missing-second-level' => [
@@ -114,7 +114,7 @@ final class ResourceGeneratorFactoryTest extends TestCase
     /**
      * @psalm-return iterable<string, array{0: mixed}>
      */
-    public function invalidStrategiesConfig(): iterable
+    public static function invalidStrategiesConfig(): iterable
     {
         yield 'false'      => [false];
         yield 'true'       => [true];

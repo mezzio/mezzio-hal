@@ -17,7 +17,7 @@ use function substr;
 final class ExceptionTest extends TestCase
 {
     /** @return iterable<string, array{0: string}> */
-    public function exception(): iterable
+    public static function exception(): iterable
     {
         $pos = strrpos(ExceptionInterface::class, '\\');
         assert($pos !== false);

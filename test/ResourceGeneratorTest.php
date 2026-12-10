@@ -690,7 +690,7 @@ final class ResourceGeneratorTest extends TestCase
     }
 
     /** @return iterable<string, array{0: ResourceGenerator\StrategyInterface, 1: class-string<Metadata\AbstractCollectionMetadata>}> */
-    public function strategyCollection(): iterable
+    public static function strategyCollection(): iterable
     {
         yield 'route-based-collection' => [
             new ResourceGenerator\RouteBasedCollectionStrategy(),
@@ -704,7 +704,7 @@ final class ResourceGeneratorTest extends TestCase
     }
 
     /** @return iterable<string, array{0: ResourceGenerator\StrategyInterface}> */
-    public function strategyResource(): iterable
+    public static function strategyResource(): iterable
     {
         yield 'route-based-resource' => [
             new ResourceGenerator\RouteBasedResourceStrategy(),
