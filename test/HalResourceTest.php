@@ -27,7 +27,7 @@ final class HalResourceTest extends TestCase
     /**
      * @psalm-return array<string, array{0: string, 1: string}>
      */
-    public function invalidElementNames(): array
+    public static function invalidElementNames(): array
     {
         return [
             'empty'     => ['', 'cannot be empty'],
@@ -541,7 +541,7 @@ final class HalResourceTest extends TestCase
     /**
      * @psalm-return iterable<string, array{0: HalResource, 1: array}>
      */
-    public function populatedResources(): iterable
+    public static function populatedResources(): iterable
     {
         $resource = (new HalResource())
             ->withLink(new Link('self', '/api/foo'))

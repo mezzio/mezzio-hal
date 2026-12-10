@@ -133,7 +133,7 @@ final class MetadataMapFactoryTest extends TestCase
     }
 
     /** @return iterable<string, array{0: array, 1: string}> */
-    public function invalidMetadata(): iterable
+    public static function invalidMetadata(): iterable
     {
         $types = [
             UrlBasedResourceMetadata::class,

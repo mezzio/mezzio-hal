@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<files psalm-version="6.20.10@7fc81490f861c801061836a9010603d2393bf8da">
+<files psalm-version="6.21.4@72023213487628df0bc5b2e02d68cbac614b7ef5">
   <file src="src/Exception/InvalidObjectException.php">
     <PossiblyUnusedMethod>
       <code><![CDATA[forNonObject]]></code>
@@ -531,56 +531,10 @@
       <code><![CDATA[self::assertAttributeSame($xmlRenderer, 'xmlRenderer', $instance)]]></code>
       <code><![CDATA[self::assertAttributeSame($xmlRenderer, 'xmlRenderer', $instance)]]></code>
     </DeprecatedMethod>
-    <MixedMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
     <UndefinedClass>
       <code><![CDATA[StreamInterface]]></code>
       <code><![CDATA[StreamInterface]]></code>
     </UndefinedClass>
-    <UndefinedMagicMethod>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="test/InMemoryContainer.php">
     <PossiblyUnusedMethod>
@@ -619,30 +573,12 @@
     <MixedArgument>
       <code><![CDATA[UrlGenerator::class]]></code>
     </MixedArgument>
-    <MixedMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
     <UndefinedClass>
       <code><![CDATA[UrlGenerator]]></code>
       <code><![CDATA[UrlGenerator]]></code>
       <code><![CDATA[UrlGenerator]]></code>
       <code><![CDATA[UrlGenerator]]></code>
     </UndefinedClass>
-    <UndefinedMagicMethod>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-    </UndefinedMagicMethod>
-  </file>
-  <file src="test/LinkGeneratorTest.php">
-    <MixedMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
-    <UndefinedMagicMethod>
-      <code><![CDATA[generate]]></code>
-      <code><![CDATA[generate]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="test/LinkTest.php">
     <ArgumentTypeCoercion>
@@ -846,55 +782,11 @@
     <MixedAssignment>
       <code><![CDATA[$childCollection]]></code>
     </MixedAssignment>
-    <MixedMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
-    <UndefinedMagicMethod>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="test/ResourceGenerator/ResourceWithNestedInstancesTest.php">
     <InvalidArgument>
       <code><![CDATA[$request]]></code>
     </InvalidArgument>
-    <MixedMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
-    <UndefinedMagicMethod>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="test/ResourceGenerator/ResourceWithSelfReferringInstanceTest.php">
     <MixedArgument>
@@ -902,23 +794,11 @@
       <code><![CDATA[$linkGenerator->reveal()]]></code>
       <code><![CDATA[$metadataMap->reveal()]]></code>
     </MixedArgument>
-    <MixedMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
     <PossiblyUndefinedMethod>
       <code><![CDATA[reveal]]></code>
       <code><![CDATA[reveal]]></code>
       <code><![CDATA[reveal]]></code>
     </PossiblyUndefinedMethod>
-    <UndefinedMagicMethod>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="test/ResourceGenerator/RouteBasedCollectionWithRouteParamsTest.php">
     <ArgumentTypeCoercion>
@@ -952,41 +832,7 @@
     <MixedMethodCall>
       <code><![CDATA[willReturn]]></code>
       <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
     </MixedMethodCall>
-    <UndefinedMagicMethod>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[getAttribute]]></code>
-      <code><![CDATA[getAttribute]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
-    <UndefinedMethod>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </UndefinedMethod>
   </file>
   <file src="test/ResourceGenerator/UrlBasedCollectionWithRouteParamsTest.php">
     <ArgumentTypeCoercion>
@@ -1002,47 +848,13 @@
     </InvalidArgument>
     <MixedMethodCall>
       <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
     </MixedMethodCall>
-    <UndefinedMagicMethod>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
-    <UndefinedMethod>
-      <code><![CDATA[willReturn]]></code>
-    </UndefinedMethod>
   </file>
   <file src="test/ResourceGeneratorFactoryTest.php">
     <DeprecatedMethod>
       <code><![CDATA[assertAttributeSame]]></code>
       <code><![CDATA[assertAttributeSame]]></code>
     </DeprecatedMethod>
-    <InvalidMethodCall>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </InvalidMethodCall>
     <MixedArgument>
       <code><![CDATA[$this->container->reveal()]]></code>
       <code><![CDATA[$this->container->reveal()]]></code>
@@ -1056,14 +868,13 @@
       <code><![CDATA[willReturn]]></code>
       <code><![CDATA[willReturn]]></code>
       <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
     </MixedMethodCall>
+    <PossiblyInvalidMethodCall>
+      <code><![CDATA[willReturn]]></code>
+      <code><![CDATA[willReturn]]></code>
+      <code><![CDATA[willReturn]]></code>
+      <code><![CDATA[willReturn]]></code>
+    </PossiblyInvalidMethodCall>
     <PossiblyUndefinedMethod>
       <code><![CDATA[reveal]]></code>
       <code><![CDATA[reveal]]></code>
@@ -1076,24 +887,6 @@
       <code><![CDATA[CustomLinkGenerator]]></code>
       <code><![CDATA[CustomLinkGenerator]]></code>
     </UndefinedClass>
-    <UndefinedMagicMethod>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
   </file>
   <file src="test/ResourceGeneratorTest.php">
     <DeprecatedMethod>
@@ -1132,7 +925,9 @@
       <code><![CDATA[$ids[]]]></code>
       <code><![CDATA[$item]]></code>
     </MixedAssignment>
-    <MixedMethodCall>
+    <PossiblyUndefinedMethod>
+      <code><![CDATA[shouldNotBeCalled]]></code>
+      <code><![CDATA[shouldNotBeCalled]]></code>
       <code><![CDATA[shouldNotBeCalled]]></code>
       <code><![CDATA[willReturn]]></code>
       <code><![CDATA[willReturn]]></code>
@@ -1153,45 +948,7 @@
       <code><![CDATA[willReturn]]></code>
       <code><![CDATA[willReturn]]></code>
       <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </MixedMethodCall>
+    </PossiblyUndefinedMethod>
     <TooFewArguments>
       <code><![CDATA[fromRoute]]></code>
       <code><![CDATA[fromRoute]]></code>
@@ -1206,112 +963,6 @@
       <code><![CDATA[fromRoute]]></code>
       <code><![CDATA[fromRoute]]></code>
     </TooFewArguments>
-    <UndefinedMagicMethod>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[fromRoute]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[get]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[getQueryParams]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-      <code><![CDATA[has]]></code>
-    </UndefinedMagicMethod>
-    <UndefinedMethod>
-      <code><![CDATA[shouldNotBeCalled]]></code>
-      <code><![CDATA[shouldNotBeCalled]]></code>
-      <code><![CDATA[shouldNotBeCalled]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-      <code><![CDATA[willReturn]]></code>
-    </UndefinedMethod>
     <UnsafeInstantiation>
       <code><![CDATA[new $metadata(
             TestAsset\FooBar::class,

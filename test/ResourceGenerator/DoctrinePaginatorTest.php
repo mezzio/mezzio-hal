@@ -65,7 +65,7 @@ final class DoctrinePaginatorTest extends TestCase
     }
 
     /** @return iterable<string, array{0: int, 1: int}> */
-    public function invalidPageCombinations(): iterable
+    public static function invalidPageCombinations(): iterable
     {
         yield 'negative'   => [-1, 100];
         yield 'zero'       => [0, 100];

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace MezzioTest\Hal;
 
 use Generator;
+use LogicException;
 use Mezzio\Container\ResponseFactoryFactory;
 use Mezzio\Hal\Response\CallableResponseFactoryDecorator;
 use MezzioTest\Hal\TestAsset\Psr17ResponseFactoryTraitImplementation;
@@ -26,14 +27,14 @@ final class Psr17ResponseFactoryTraitTest extends TestCase
     /**
      * @psalm-return Generator<non-empty-string,array{0:array<string,mixed>}>
      */
-    public function configurationsWithOverriddenResponseInterfaceFactory(): Generator
+    public static function configurationsWithOverriddenResponseInterfaceFactory(): Generator
     {
         yield 'default' => [
             [
                 'dependencies' => [
                     'factories' => [
                         ResponseInterface::class
-                            => fn(): ResponseInterface => $this->createMock(ResponseInterface::class),
+                            => static fn(): never => throw new LogicException('Factory should not be invoked'),
                     ],
                 ],
             ],
@@ -54,7 +55,7 @@ final class Psr17ResponseFactoryTraitTest extends TestCase
                 'dependencies' => [
                     'delegators' => [
                         ResponseInterface::class => [
-                            fn(): ResponseInterface => $this->createMock(ResponseInterface::class),
+                            static fn(): never => throw new LogicException('Factory should not be invoked'),
                         ],
                     ],
                 ],

@@ -67,7 +67,7 @@ final class LinkTest extends TestCase
     /**
      * @psalm-return array<string, array{0: mixed}>
      */
-    public function invalidRelations(): array
+    public static function invalidRelations(): array
     {
         return [
             'null'         => [null],
@@ -140,7 +140,7 @@ final class LinkTest extends TestCase
     /**
      * @psalm-return array<string, array{0: mixed}>
      */
-    public function invalidUriTypes(): array
+    public static function invalidUriTypes(): array
     {
         return [
             'null'         => [null],
@@ -169,7 +169,7 @@ final class LinkTest extends TestCase
     /**
      * @psalm-return iterable<string, array{0: string|object}>
      */
-    public function validUriTypes(): iterable
+    public static function validUriTypes(): iterable
     {
         yield 'string' => ['https://example.com/api/link'];
         yield 'castable-object' => [new TestAsset\Uri('https://example.com/api/link')];
@@ -196,7 +196,7 @@ final class LinkTest extends TestCase
     /**
      * @psalm-return array<string, array{0: mixed}>
      */
-    public function invalidAttributeNames(): array
+    public static function invalidAttributeNames(): array
     {
         return [
             'null'         => [null],
@@ -227,7 +227,7 @@ final class LinkTest extends TestCase
     /**
      * @psalm-return array<string, array{0: mixed}>
      */
-    public function invalidAttributeValues(): array
+    public static function invalidAttributeValues(): array
     {
         return [
             'array-with-non-string-values' => [[null, false, true, 0, 0.0, 1, 1.1, 'foo']],
@@ -250,7 +250,7 @@ final class LinkTest extends TestCase
     /**
      * @psalm-return array<string, array{0: string, 1: mixed}>
      */
-    public function validAttributes(): array
+    public static function validAttributes(): array
     {
         return [
             'false'      => ['foo', false],
