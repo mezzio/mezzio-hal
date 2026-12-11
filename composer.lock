@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "45d8e25c29e4593d5073b44a7127a5b3",
+    "content-hash": "7f19a656d8ba4650516d745acb6af84e",
     "packages": [
         {
             "name": "psr/container",
@@ -1250,23 +1250,23 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.22.30",
+            "version": "0.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "3dc2ad222e3f02098496a66a3e61707ad0deaaf4"
+                "reference": "aa14b6bbdf3bb74bc03e6897c0c1b69e779fac9f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/3dc2ad222e3f02098496a66a3e61707ad0deaaf4",
-                "reference": "3dc2ad222e3f02098496a66a3e61707ad0deaaf4",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/aa14b6bbdf3bb74bc03e6897c0c1b69e779fac9f",
+                "reference": "aa14b6bbdf3bb74bc03e6897c0c1b69e779fac9f",
                 "shasum": ""
             },
             "require": {
                 "boundwize/jsonrecast": "^1.0",
                 "composer-runtime-api": "^2.0",
-                "fidry/cpu-core-counter": "^1.4",
-                "nikic/php-parser": "^5.9",
+                "fidry/cpu-core-counter": "^1.5",
+                "nikic/php-parser": "^5.10",
                 "php": "^8.2"
             },
             "require-dev": {
@@ -1307,18 +1307,23 @@
                 "dev",
                 "fast",
                 "fixer",
+                "high-performance",
                 "layer",
                 "mvc",
+                "patcher",
+                "performance",
+                "performant",
                 "psr1",
                 "psr12",
                 "psr15",
                 "psr4",
+                "speed",
                 "static analysis",
                 "yagni"
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.22.30"
+                "source": "https://github.com/boundwize/structarmed/tree/0.23.2"
             },
             "funding": [
                 {
@@ -1326,8 +1331,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-10T17:44:37+00:00",
-            "published-time": "2026-12-10T17:45:20+00:00"
+            "time": "2026-12-11T17:17:18+00:00",
+            "published-time": "2026-12-11T17:17:45+00:00"
         },
         {
             "name": "brick/varexporter",
